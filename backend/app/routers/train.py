@@ -40,7 +40,7 @@ async def upload_training_document(
             detail="No se pudo extraer texto del documento. Verifique el archivo.",
         )
 
-    doc_id = vector_store.add_document(
+    doc_id, created_at = vector_store.add_document(
         text=text,
         filename=file.filename,
         status=status.value,
@@ -49,9 +49,6 @@ async def upload_training_document(
         module=module,
     )
 
-    docs = vector_store.get_all_documents(module=module)
-    created = next((d["created_at"] for d in docs if d["id"] == doc_id), "")
-
     return TrainDocumentResponse(
         id=doc_id,
         filename=file.filename,
@@ -59,7 +56,7 @@ async def upload_training_document(
         reason=reason,
         category=category,
         module=module,
-        created_at=created,
+        created_at=created_at,
     )
 
 

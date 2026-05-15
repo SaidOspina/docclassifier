@@ -36,8 +36,8 @@ class VectorStore:
         reason: str,
         category: str,
         module: str = "general",
-    ) -> str:
-        """Store a document with its classification metadata."""
+    ) -> tuple[str, str]:
+        """Store a document with its classification metadata. Returns (doc_id, created_at)."""
         collection = self._get_collection(module)
         doc_id = str(uuid.uuid4())
         now = datetime.utcnow().isoformat()
@@ -56,7 +56,7 @@ class VectorStore:
             ],
             ids=[doc_id],
         )
-        return doc_id
+        return doc_id, now
 
     def find_similar(
         self,
@@ -78,7 +78,7 @@ class VectorStore:
         results = collection.query(
             query_texts=[text[:8000]],
             n_results=actual_n,
-            where=where_filter if where_filter and count > 0 else None,
+            where=where_filter or None,
         )
         return results
 
@@ -113,9 +113,11 @@ class VectorStore:
     def update_document(self, doc_id: str, status: str, reason: str, module: str = "general"):
         """Update a document's classification (for feedback loop)."""
         collection = self._get_collection(module)
+        existing = collection.get(ids=[doc_id], include=["metadatas"])
+        current_meta = existing["metadatas"][0] if existing["metadatas"] else {}
         collection.update(
             ids=[doc_id],
-            metadatas=[{"status": status, "reason": reason}],
+            metadatas=[{**current_meta, "status": status, "reason": reason}],
         )
 
     def delete_document(self, doc_id: str, module: str = "general"):

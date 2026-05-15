@@ -1,8 +1,7 @@
 import fitz  # PyMuPDF
 from docx import Document as DocxDocument
 from pathlib import Path
-import tempfile
-import os
+from io import BytesIO
 
 
 async def extract_text(file_bytes: bytes, filename: str) -> str:
@@ -30,13 +29,6 @@ def _extract_pdf(file_bytes: bytes) -> str:
 
 def _extract_docx(file_bytes: bytes) -> str:
     """Extract text from DOCX."""
-    with tempfile.NamedTemporaryFile(suffix=".docx", delete=False) as tmp:
-        tmp.write(file_bytes)
-        tmp_path = tmp.name
-
-    try:
-        doc = DocxDocument(tmp_path)
-        paragraphs = [p.text for p in doc.paragraphs if p.text.strip()]
-        return "\n".join(paragraphs).strip()
-    finally:
-        os.unlink(tmp_path)
+    doc = DocxDocument(BytesIO(file_bytes))
+    paragraphs = [p.text for p in doc.paragraphs if p.text.strip()]
+    return "\n".join(paragraphs).strip()

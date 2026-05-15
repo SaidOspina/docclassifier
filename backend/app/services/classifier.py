@@ -4,6 +4,13 @@ import httpx
 from app.config import settings
 from app.services.vector_store import vector_store
 
+# Shared client — reuses TCP connections across all Ollama requests.
+# Closed via lifespan in main.py.
+_ollama_client = httpx.AsyncClient(
+    timeout=httpx.Timeout(connect=5.0, read=300.0, write=30.0, pool=5.0),
+    limits=httpx.Limits(max_connections=4, max_keepalive_connections=2),
+)
+
 
 SYSTEM_PROMPT = """Eres un sistema experto en evaluación y clasificación de documentos.
 
@@ -152,31 +159,32 @@ async def _classify_with_ollama(text: str, category: str, module: str) -> dict:
         ],
         "stream": False,
         "format": "json",
+        "keep_alive": "10m",
         "options": {
             "temperature": 0.3,
-            "num_predict": 1024,
+            "num_predict": 512,
+            "num_ctx": 4096,
         },
     }
 
-    async with httpx.AsyncClient(timeout=300.0) as client:
-        try:
-            response = await client.post(
-                f"{settings.ollama_base_url}/api/chat",
-                json=payload,
-            )
-            response.raise_for_status()
-        except httpx.ConnectError:
+    try:
+        response = await _ollama_client.post(
+            f"{settings.ollama_base_url}/api/chat",
+            json=payload,
+        )
+        response.raise_for_status()
+    except httpx.ConnectError:
+        raise ConnectionError(
+            "No se pudo conectar con Ollama. "
+            "Asegúrate de que Ollama esté corriendo: ejecuta 'ollama serve' en otra terminal."
+        )
+    except httpx.HTTPStatusError as e:
+        if e.response.status_code == 404:
             raise ConnectionError(
-                "No se pudo conectar con Ollama. "
-                "Asegúrate de que Ollama esté corriendo: ejecuta 'ollama serve' en otra terminal."
+                f"Modelo '{settings.ollama_model}' no encontrado. "
+                f"Descárgalo con: ollama pull {settings.ollama_model}"
             )
-        except httpx.HTTPStatusError as e:
-            if e.response.status_code == 404:
-                raise ConnectionError(
-                    f"Modelo '{settings.ollama_model}' no encontrado. "
-                    f"Descárgalo con: ollama pull {settings.ollama_model}"
-                )
-            raise
+        raise
 
     data = response.json()
     response_text = data.get("message", {}).get("content", "").strip()
@@ -196,7 +204,7 @@ async def _classify_with_anthropic(text: str, category: str, module: str) -> dic
     system_prompt = _get_system_prompt(module)
 
     response = client.messages.create(
-        model="claude-sonnet-4-20250514",
+        model="claude-sonnet-4-6",
         max_tokens=1024,
         system=system_prompt,
         messages=[{"role": "user", "content": user_message}],
@@ -280,25 +288,24 @@ async def classify_document(text: str, category: str = "general", module: str = 
 async def check_ollama_status() -> dict:
     """Check if Ollama is running and the model is available."""
     try:
-        async with httpx.AsyncClient(timeout=5.0) as client:
-            response = await client.get(f"{settings.ollama_base_url}/api/tags")
-            response.raise_for_status()
-            data = response.json()
+        response = await _ollama_client.get(f"{settings.ollama_base_url}/api/tags")
+        response.raise_for_status()
+        data = response.json()
 
-            models = [m["name"] for m in data.get("models", [])]
-            model_ready = any(settings.ollama_model in m for m in models)
+        models = [m["name"] for m in data.get("models", [])]
+        model_ready = any(settings.ollama_model in m for m in models)
 
-            return {
-                "ollama_running": True,
-                "model_name": settings.ollama_model,
-                "model_installed": model_ready,
-                "available_models": models,
-                "message": (
-                    "Ollama listo"
-                    if model_ready
-                    else f"Modelo no encontrado. Ejecuta: ollama pull {settings.ollama_model}"
-                ),
-            }
+        return {
+            "ollama_running": True,
+            "model_name": settings.ollama_model,
+            "model_installed": model_ready,
+            "available_models": models,
+            "message": (
+                "Ollama listo"
+                if model_ready
+                else f"Modelo no encontrado. Ejecuta: ollama pull {settings.ollama_model}"
+            ),
+        }
     except (httpx.ConnectError, httpx.HTTPError):
         return {
             "ollama_running": False,

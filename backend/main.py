@@ -1,10 +1,20 @@
+from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.routers import train, evaluate
 
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    yield
+    from app.services.classifier import _ollama_client
+    await _ollama_client.aclose()
+
+
 app = FastAPI(
+    lifespan=lifespan,
     title="DocClassifier AI",
     description=(
         "Sistema inteligente de clasificación de documentos. "
