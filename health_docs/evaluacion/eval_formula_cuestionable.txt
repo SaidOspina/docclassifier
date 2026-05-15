@@ -1,0 +1,37 @@
+FORMULA MÉDICA
+==============
+Médico: Dr. Juan P. García
+Teléfono: 311-222-3333
+
+Paciente: Eduardo Hernández
+Fecha: 14/05/2026
+
+Rx:
+- Clonazepam 2mg - tomar 1 tableta en la noche por 3 meses (90 tabletas)
+- Alprazolam 1mg - tomar 1 tableta cada 8 horas por 2 meses (180 tabletas)
+- Zolpidem 10mg - tomar 1 tableta en la noche por 1 mes (30 tabletas)
+
+Para: ansiedad y problemas para dormir
+
+Dr. Juan García
+Reg. Médico: (número borroso/ilegible en el original)
+
+---
+
+PROBLEMAS DETECTADOS EN ESTE DOCUMENTO:
+
+1. POLIFARMACIA BENZODIACEPÍNICA CUESTIONABLE: Se prescriben simultáneamente tres sustancias psicoactivas/depresoras del SNC (Clonazepam + Alprazolam + Zolpidem), lo cual es farmacológicamente cuestionable e implica riesgo de depresión respiratoria severa y dependencia.
+
+2. CANTIDADES EXCESIVAS: Las cantidades prescritas (90 + 180 + 30 tabletas) son inusualmente altas para una primera prescripción sin diagnóstico psiquiátrico formal documentado.
+
+3. DIAGNÓSTICO VAGO: "Ansiedad y problemas para dormir" no está codificado en CIE-10 y no especifica si fue evaluación psiquiátrica formal o diagnóstico presuntivo de médico general.
+
+4. NÚMERO DE REGISTRO MÉDICO ILEGIBLE: El RETHUS del médico no puede verificarse.
+
+5. DATOS INCOMPLETOS DEL PACIENTE: Sin CC, sin fecha de nacimiento, sin EPS, sin diagnóstico formal.
+
+6. BENZODIACEPINAS EN COLOMBIA: Son medicamentos de control especial (Lista IV de Psicotrópicos según Resolución 1478/2006). Su prescripción requiere fórmula de control especial con datos completos y verificables del médico y del paciente. Este documento NO cumple los requisitos.
+
+7. SIN SELLO MÉDICO ni sello institucional.
+
+ESTADO: DEBE SER DENEGADO - Prescripción incompleta, con datos ilegibles, cantidades excesivas de medicamentos controlados y sin cumplimiento de normativa de control especial (Resolución 1478/2006 - MinSalud Colombia).

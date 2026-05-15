@@ -1,0 +1,89 @@
+RESULTADOS DE LABORATORIO CLÍNICO
+==================================
+LABORATORIO: LabClin S.A.S. - Laboratorio Clínico Certificado
+NIT: 900.456.123-7
+Dirección: Calle 72 # 10-07, Bogotá D.C.
+Teléfono: (601) 345-6789 | Certificación ICONTEC: LC-2019-0045
+Acreditación: ONAC AC-0123-2021
+
+DATOS DE LA MUESTRA:
+N° de orden: 2026-0514-07823
+Fecha de toma de muestra: 14/05/2026 - 07:45 AM
+Fecha de resultado: 14/05/2026 - 11:30 AM
+Tipo de muestra: Sangre venosa periférica + Orina de primera hora
+
+DATOS DEL PACIENTE:
+Nombre: Ana Sofía Mendoza Villalba
+C.C.: 1.020.345.678 de Bogotá
+Fecha de nacimiento: 03/11/1992 | Edad: 33 años
+Sexo: Femenino | EPS: Sura
+Médico remitente: Dr. Carlos Herrera - RM 72341-Col
+Diagnóstico presuntivo: Control DM2 / Infección urinaria
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CUADRO HEMÁTICO COMPLETO (CHC):
+
+Parámetro              | Resultado  | Unidad    | Valor de referencia
+-----------------------|------------|-----------|--------------------
+Hemoglobina            | 12.8       | g/dL      | 12.0 - 16.0 (F)
+Hematocrito            | 38.4       | %         | 36 - 46 (F)
+Eritrocitos (GR)       | 4.25       | x10^6/µL  | 3.8 - 5.2 (F)
+VCM                    | 90.3       | fL        | 80 - 100
+HCM                    | 30.1       | pg        | 27 - 33
+CHCM                   | 33.3       | g/dL      | 32 - 36
+Leucocitos (GB)        | 12.400 [H] | /µL       | 4.500 - 11.000
+  Neutrófilos          | 78% [H]    | %         | 40 - 70%
+  Linfocitos           | 15%        | %         | 20 - 40%
+  Monocitos            | 6%         | %         | 2 - 10%
+  Eosinófilos          | 1%         | %         | 0 - 6%
+  Basófilos            | 0%         | %         | 0 - 2%
+Plaquetas              | 287.000    | /µL       | 150.000 - 400.000
+VSG (1 hora)           | 22 [H]     | mm/hora   | 0 - 20 (F)
+
+GLICEMIA EN AYUNAS:
+Glucosa en ayunas: 138 mg/dL [H]   (VR: 70 - 100 mg/dL)
+Hemoglobina glicosilada (HbA1c): 7.8% [H]   (VR: < 5.7% normal; 5.7-6.4% prediabetes; >6.5% DM)
+
+PERFIL LIPÍDICO:
+Colesterol total: 192 mg/dL   (VR: < 200 mg/dL) - Deseable
+Triglicéridos: 168 mg/dL [H]   (VR: < 150 mg/dL)
+HDL-Colesterol: 48 mg/dL      (VR: > 50 mg/dL F) - Límite bajo
+LDL-Colesterol (calc.): 110 mg/dL   (VR: < 100 mg/dL DM) - Por encima de meta
+
+FUNCIÓN RENAL:
+Creatinina sérica: 0.82 mg/dL   (VR: 0.5 - 1.1 mg/dL F)
+Urea: 24 mg/dL                   (VR: 10 - 50 mg/dL)
+TFG estimada (CKD-EPI): 94 mL/min/1.73m²  (VR: > 60 mL/min/1.73m²)
+Microalbuminuria en orina: 48 mg/g creatinina [H]   (VR: < 30 mg/g) - Microalbuminuria
+
+UROANÁLISIS:
+Aspecto: Turbio | Color: Amarillo oscuro
+pH: 5.5 | Densidad: 1.022
+Proteínas: Negativo | Glucosa: Positivo (+) [H]
+Nitritos: Positivo (+) [H]
+Leucocitos (estearasa): Positivo (+++) [H]
+Eritrocitos (sedimento): 5-8 por campo [H]   (VR: 0-3/campo)
+Bacterias: Abundantes [H]
+Cilindros: Ausentes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERPRETACIÓN / NOTAS DEL LABORATORIO:
+1. Leucocitosis con neutrofilia y elevación de VSG sugestivo de proceso infeccioso bacteriano activo. Compatible con cuadro de infección urinaria.
+2. Uroanálisis con datos fuertemente sugestivos de Infección de Vías Urinarias (nitritos +, piuria significativa, bacteriuria). Se recomienda urocultivo.
+3. Glicemia en ayunas y HbA1c por encima de metas en paciente con DM2. Requiere ajuste terapéutico.
+4. Microalbuminuria incipiente. Vigilar función renal.
+
+BACTERIÓLOGA RESPONSABLE:
+Nombre: Milena Ochoa Roldán
+Tarjeta profesional: 34567-BQ
+Firma: [Firma digital verificada]
+
+MÉDICO PATÓLOGO REVISOR:
+Nombre: Dr. Germán Andrés Lozano
+Registro Médico: 23456-Col
+Fecha y hora de validación: 14/05/2026 - 11:30 AM
+
+[FIRMA DIGITAL] [SELLO DEL LABORATORIO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DOCUMENTO VÁLIDO PARA USO CLÍNICO
+Los valores marcados con [H] = Alto / [L] = Bajo respecto a los valores de referencia

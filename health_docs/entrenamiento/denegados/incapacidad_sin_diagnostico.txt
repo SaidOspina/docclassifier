@@ -1,0 +1,39 @@
+CERTIFICADO MÉDICO
+==================
+Dr. Roberto Aguirre (sin registro médico especificado)
+Consultorio particular, Cali
+
+Fecha: 13/05/2026
+
+A QUIEN CORRESPONDA:
+
+Por medio de la presente certifico que el señor/señora:
+
+Nombre: (nombre ilegible en el documento original)
+Documento: (no registrado)
+
+Estuvo bajo mi atención médica y requiere incapacidad laboral por:
+
+DÍAS DE INCAPACIDAD: 5 días
+Desde: 13/05/2026 hasta: 18/05/2026
+
+El paciente presenta síntomas que le impiden realizar sus actividades laborales normales.
+
+Firma: R. Aguirre (rúbrica informal)
+
+---
+
+PROBLEMAS IDENTIFICADOS EN ESTE DOCUMENTO:
+
+1. NO tiene diagnóstico médico especificado (ni en texto libre ni en código CIE-10). La ley colombiana exige diagnóstico para reconocimiento de incapacidades.
+2. El nombre del paciente es ilegible y no hay número de documento de identidad.
+3. El médico no registró su número de registro médico (RETHUS), lo cual es obligatorio.
+4. No hay datos de la EPS del paciente para efectos de reconocimiento de la prestación económica.
+5. No hay sello médico ni institucional.
+6. No hay indicaciones de tratamiento ni de restricciones específicas.
+7. La firma es informal (rúbrica) sin información que permita verificar la identidad del médico.
+8. No hay código de habilitación de IPS o consultorio.
+
+Este documento NO cumple con los requisitos del Decreto 19/2012, la Resolución 2266/1998 y la normativa del SGSSS para el reconocimiento de incapacidades laborales. Las EPS pueden rechazar el pago de la incapacidad si el certificado no cumple con estos requisitos mínimos.
+
+ESTADO: RECHAZADO - Documento incompleto, sin diagnóstico y sin datos del médico.

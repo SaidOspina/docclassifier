@@ -1,0 +1,72 @@
+AUTORIZACIÓN DE SERVICIOS DE SALUD - EPS
+=========================================
+ENTIDAD PROMOTORA DE SALUD: SURA EPS
+NIT: 800.088.702-3
+CÓDIGO SUPERINTENDENCIA: EPS-S-0004
+
+AUTORIZACIÓN N°: AUT-SURA-2026-0514-78923
+Fecha de generación: 14/05/2026
+Fecha de vencimiento: 13/06/2026 (30 días)
+Estado: AUTORIZADA ✓
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DATOS DEL AFILIADO:
+Nombre: Diego Alejandro Vargas Montoya
+C.C.: 1.123.456.789 de Pereira
+Fecha de nacimiento: 12/09/1990 | Edad: 35 años
+N° afiliación: SURA-00-1123456789-3
+Tipo de afiliación: Cotizante
+Régimen: Contributivo
+Estrato: 3
+
+DATOS DEL MÉDICO REMITENTE (IPS Primaria):
+Médico: Dra. Paola Andrea Ríos Montoya
+Registro Médico: 91234-Col
+IPS de origen: Centro de Salud Villa del Prado - Pereira
+Código prestador: 660013456701
+Fecha de solicitud: 12/05/2026
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SERVICIO AUTORIZADO:
+Tipo de servicio: CONSULTA CON ESPECIALISTA
+Especialidad: Cardiología
+Código CUPS: 890101 - Consulta de primera vez por Cardiología
+Diagnóstico remisión (CIE-10): I49.9 - Arritmia cardíaca, no especificada
+Diagnóstico secundario: I10 - Hipertensión arterial
+
+PRESTADOR AUTORIZADO:
+IPS de destino: Centro Cardiovascular Colombiano - Clínica Marly
+NIT IPS prestadora: 860.025.767-5
+Código habilitación: 110010062301
+Dirección: Calle 50 # 9-67, Bogotá D.C.
+Teléfono: (601) 343-6600
+
+INDICACIONES PARA EL AFILIADO:
+1. Presentar esta autorización ORIGINAL en la IPS prestadora el día de la cita.
+2. Llevar documento de identidad original.
+3. Llegar 15 minutos antes de la hora de la cita.
+4. Esta autorización es personal e intransferible.
+5. Válida ÚNICAMENTE para la atención especificada (1 consulta de primera vez con Cardiología).
+6. En caso de no poder asistir, cancelar con mínimo 24 horas de anticipación al teléfono indicado.
+7. Cualquier procedimiento adicional deberá ser autorizado previamente por SURA EPS.
+
+INFORMACIÓN DE CONTACTO SURA EPS:
+Línea de servicio al usuario: 01-8000-517-000 (sin costo)
+Portal web: www.eps.sura.com.co
+WhatsApp: 322-222-7878
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AUTORIZADO POR:
+Departamento de Autorizaciones - SURA EPS
+Área de Gestión de Servicios
+
+Coordinadora de Autorizaciones: Lina María Cardona Herrera
+Código funcionario: SURA-AUTH-2345
+
+Firma electrónica verificada: [FIRMA DIGITAL SURA]
+Sello digital: [SELLO ELECTRÓNICO SURA EPS]
+Código QR de validación: [QR-AUT-2026-78923]
+
+Fecha de autorización: 14/05/2026 - 10:25 AM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Este documento fue generado por el sistema de autorizaciones de SURA EPS y tiene plena validez según Resolución 3047/2008 del Ministerio de Salud y Protección Social de Colombia.

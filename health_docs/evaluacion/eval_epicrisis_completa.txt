@@ -1,0 +1,77 @@
+EPICRISIS DE EGRESO HOSPITALARIO
+==================================
+INSTITUCIÓN: Fundación Hospital San Carlos - Bogotá
+NIT: 860.045.128-2
+CÓDIGO HABILITACIÓN: 110010038001
+
+DATOS DEL PACIENTE:
+Nombre: Carlos Andrés Mejía Londoño
+C.C.: 71.890.123 de Bogotá
+Fecha de nacimiento: 14/01/1985 | Edad: 41 años
+Sexo: Masculino | Grupo: B+
+EPS: Nueva EPS | N° Historia: HC-FHSC-89012
+Cama: 307-A | Servicio: Cirugía General
+
+HOSPITALIZACIÓN:
+Ingreso: 10/05/2026 - 08:00 AM (programado)
+Egreso: 14/05/2026 - 09:30 AM
+Días hospitalizados: 4 días
+
+DIAGNÓSTICO PRINCIPAL DE EGRESO:
+K40.9 - Hernia inguinal unilateral sin obstrucción ni gangrena (reparada)
+
+DIAGNÓSTICO SECUNDARIO:
+Z96.641 - Presencia de implante de malla sintética en hernia inguinal izquierda
+
+RESUMEN DE HOSPITALIZACIÓN:
+Paciente masculino de 41 años quien ingresó de manera programada para colecistectomía laparoscópica electiva. Preoperatorio completo sin hallazgos de riesgo anestésico-quirúrgico (ASA I). Análisis de laboratorio preoperatorio dentro de límites normales. Valoración por anestesiología: aprobado para procedimiento bajo anestesia general.
+
+Procedimiento realizado el 10/05/2026 a las 10:15 AM: Herniorrafia inguinal laparoscópica izquierda + colocación de malla de polipropileno. Duración: 65 minutos. Sangrado intraoperatorio: mínimo (< 20 mL). Sin complicaciones intraoperatorias.
+
+Postoperatorio inmediato en sala de recuperación sin incidentes (2 horas). Trasladado a hospitalización en buenas condiciones. Manejo del dolor con Ketorolaco IV y Acetaminofén IV en horario. Inicio de vía oral a las 6 horas postoperatorio (tolerado). Deambulación precoz el mismo día de la cirugía.
+
+Evolución postoperatoria satisfactoria. Herida operatoria en buenas condiciones, sin signos de infección. Se otorga egreso al 4° día postoperatorio con herida limpia, sin fiebre y con adecuado manejo del dolor con analgesia oral.
+
+PROCEDIMIENTOS REALIZADOS:
+- Hemograma, coagulación, glicemia, creatinina (09/05/2026) - Normal
+- RxTx preoperatoria (09/05/2026) - Normal
+- EKG preoperatorio (09/05/2026) - Ritmo sinusal normal
+- Herniorrafia inguinal laparoscópica izquierda + malla (10/05/2026)
+- Curación de herida quirúrgica (12/05/2026 y 14/05/2026)
+
+CONDICIÓN AL EGRESO:
+Hemodinámicamente estable. Afebril. Herida operatoria limpia, con puntos de sutura intradérmica en buen estado. Tolera dieta normal. Deambula sin dificultad. EVA: 2/10 con analgesia oral.
+
+TRATAMIENTO AL EGRESO:
+1. Acetaminofén 1g VO cada 8 horas por 5 días (con alimentos)
+2. Ibuprofeno 400mg VO cada 8 horas por 3 días (con alimentos, de rescate si dolor moderado)
+3. Curación de herida cada 48 horas (puede realizarse en IPS primer nivel)
+4. Retiro de puntos: 10-12 días postoperatorio en IPS primer nivel
+
+RESTRICCIONES:
+- No levantar objetos > 5 kg por 6 semanas
+- No actividad física intensa por 4 semanas
+- Puede ducharse con herida cubierta a partir del día 3 post-alta
+
+RECOMENDACIONES:
+- Consultar urgencias si presenta: fiebre > 38°C, enrojecimiento/supuración en herida, dolor súbito intenso en región inguinal, sangrado.
+
+CITA DE CONTROL POSTQUIRÚRGICO:
+Cirugía General: 21/05/2026 (7 días post-egreso) - Ya agendada.
+
+CIRUJANO TRATANTE:
+Nombre: Dr. Julián Estrada Arango
+Especialidad: Cirugía General y Laparoscópica
+Registro Médico: 67890-Col
+Institución: Fundación Hospital San Carlos
+
+Anestesiólogo: Dra. Natalia Cárdenas (RM: 78901-Col)
+Instrumentadora: Enf. Andrea Palacios (TP: 12345-ENF)
+
+Fecha de elaboración: 14/05/2026 - 09:00 AM
+
+[FIRMA DEL CIRUJANO TRATANTE]       [SELLO INSTITUCIONAL]
+_________________________________
+Dr. Julián Estrada Arango
+RM: 67890-Col | Cirugía General
+Fundación Hospital San Carlos - Bogotá

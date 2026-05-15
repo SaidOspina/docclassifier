@@ -1,0 +1,52 @@
+SOLICITUD DE AUTORIZACIÓN DE SERVICIO
+======================================
+EPS: Salud Total
+Fecha: 14/05/2026
+
+Solicito autorización para:
+CIRUGÍA: Colecistectomía laparoscópica
+
+Paciente: Martha Jiménez (sin número de CC)
+EPS: Salud Total (sin número de afiliación)
+
+Médico: Dr. (firma ilegible)
+
+Diagnóstico: cálculos en la vesícula
+
+---
+
+ANÁLISIS DEL DOCUMENTO:
+
+PROBLEMAS GRAVES IDENTIFICADOS:
+
+1. DATOS DEL PACIENTE INCOMPLETOS:
+   - No hay número de documento de identidad (CC, TI, etc.)
+   - No hay fecha de nacimiento
+   - No hay número de afiliación a la EPS
+   - No hay dirección ni teléfono del paciente
+
+2. MÉDICO SOLICITANTE NO IDENTIFICADO:
+   - La firma es ilegible
+   - No hay nombre completo del médico
+   - No hay número de registro médico (RETHUS)
+   - No hay especialidad del médico solicitante
+   - No hay institución/IPS de origen con código de habilitación
+
+3. DIAGNÓSTICO INCOMPLETO:
+   - "Cálculos en la vesícula" es un diagnóstico coloquial, no el código CIE-10 requerido (K80.x - Colelitiasis)
+   - No hay descripción clínica que justifique la urgencia o la indicación quirúrgica
+   - No hay paraclínicos que soporten el diagnóstico (ecografía, laboratorios)
+
+4. PROCEDIMIENTO MAL ESPECIFICADO:
+   - No hay código CUPS del procedimiento
+   - No hay clasificación de urgencia (electiva vs. urgente)
+   - No hay justificación clínica de la indicación quirúrgica
+
+5. DOCUMENTOS DE SOPORTE FALTANTES:
+   - No adjunta historia clínica
+   - No adjunta ecografía abdominal confirmatoria
+   - No adjunta resultados de laboratorio preoperatorio
+
+CONCLUSIÓN: Esta solicitud de autorización es INVÁLIDA. La EPS no puede procesar una autorización quirúrgica sin la identificación completa del paciente y del médico solicitante, sin diagnóstico codificado y sin los documentos de soporte requeridos.
+
+ESTADO: DEBE SER DENEGADO - Solicitud sin datos suficientes para tramitar autorización de cirugía.

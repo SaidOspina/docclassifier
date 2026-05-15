@@ -1,0 +1,39 @@
+HISTORIA CLÍNICA
+================
+Institución: Consultorio Médico Particular (sin código de habilitación registrado)
+
+Fecha: mayo 2026
+
+PACIENTE:
+Nombre: Luis (apellido ilegible)
+Edad: adulto
+EPS: no registrada
+
+Motivo: dolor de cabeza y mareo
+
+Antecedentes: no registrados
+
+Examen físico:
+TA: no tomada
+FC: no tomada
+Temperatura: no tomada
+
+El paciente refiere dolor de cabeza desde hace varios días. Dice que ha tomado acetaminofén pero no mejora. También refiere mareo al levantarse.
+
+Se revisa al paciente.
+
+Diagnóstico: cefalea
+
+PLAN:
+- Ibuprofeno cuando tenga dolor
+- Regresar si empeora
+
+[Documento sin firma]
+[Sin número de registro médico]
+[Sin sello institucional]
+[Sin datos completos del paciente: falta CC, fecha de nacimiento, EPS, número de afiliación, dirección, teléfono]
+[Sin anamnesis detallada, sin revisión por sistemas, sin examen físico completo con signos vitales]
+[Sin código CIE-10 en el diagnóstico]
+[Sin plan terapéutico específico con dosis, frecuencia y duración]
+
+OBSERVACIÓN DE AUDITORÍA: Este documento no cumple con los requisitos mínimos de la historia clínica establecidos en la Resolución 1995/1999 del Ministerio de Salud. Le faltan datos fundamentales de identificación del paciente, del profesional de salud y del acto médico. No es un documento médico-legal válido.

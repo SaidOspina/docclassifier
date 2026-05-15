@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(backend/venv/Scripts/python -c ' *)",
+      "Bash(npx vite *)",
+      "Bash(node_modules/.bin/vite build *)"
+    ]
+  }
+}

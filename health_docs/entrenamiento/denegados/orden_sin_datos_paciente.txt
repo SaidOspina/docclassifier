@@ -1,0 +1,35 @@
+ORDEN MÉDICA
+============
+Institución: (no especificada)
+Fecha: mayo de 2026
+
+Solicito los siguientes exámenes:
+
+- Cuadro hemático
+- Glicemia
+- Colesterol
+- Triglicéridos
+- Creatinina
+
+Para diagnóstico de control general.
+
+Dr. Médico Tratante
+
+---
+
+PROBLEMAS DETECTADOS:
+
+1. No hay datos del paciente: sin nombre, sin número de documento, sin fecha de nacimiento, sin EPS.
+2. No hay diagnóstico especificado (ni en CIE-10 ni en texto descriptivo).
+3. El médico solicitante no está identificado: no tiene nombre completo, ni número de registro médico (RETHUS).
+4. No hay institución de origen ni código de habilitación.
+5. No hay fecha exacta (solo "mayo de 2026").
+6. No hay firma del médico solicitante.
+7. No hay sello médico ni institucional.
+8. No se especifica si los exámenes son de urgencia o electivos.
+9. No hay información sobre el prestador donde se deben realizar los exámenes.
+10. No hay número de orden para trazabilidad.
+
+Este documento no puede ser procesado por ningún laboratorio clínico certificado en Colombia ya que no cumple con los requisitos mínimos para la solicitud de paraclínicos según las normas del SGSSS (Sistema General de Seguridad Social en Salud). La EPS no puede autorizar servicios sin la identificación completa del paciente y del profesional solicitante.
+
+ESTADO: RECHAZADO - Orden médica sin datos del paciente, sin diagnóstico y sin identificación del médico.

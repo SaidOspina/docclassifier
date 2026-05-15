@@ -1,0 +1,82 @@
+EPICRISIS / RESUMEN DE EGRESO HOSPITALARIO
+==========================================
+INSTITUCIÓN: Hospital Universitario San Ignacio
+NIT: 860.007.759-4
+CÓDIGO HABILITACIÓN: 110010036501
+Dirección: Cra. 7 # 40-62, Bogotá D.C.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DATOS DEL PACIENTE:
+Nombre: Roberto Enrique Castiblanco Mora
+Documento: C.C. 19.456.789 de Bogotá
+Fecha de nacimiento: 10/07/1960 | Edad: 65 años
+Sexo: Masculino | Grupo sanguíneo: A+
+EPS: Compensar | N° historia: HC-2026-004521
+Cama: 214-B | Servicio: Medicina Interna
+
+DATOS DE HOSPITALIZACIÓN:
+Fecha de ingreso: 05/05/2026 - 03:15 AM (Urgencias)
+Fecha de egreso: 14/05/2026 - 10:00 AM
+Días de hospitalización: 9 días
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DIAGNÓSTICO PRINCIPAL DE EGRESO:
+J18.9 - Neumonía no especificada (bacteriana, adquirida en la comunidad)
+
+DIAGNÓSTICOS SECUNDARIOS:
+I10 - Hipertensión arterial esencial (en manejo)
+E11.9 - Diabetes mellitus tipo 2 sin complicaciones
+J44.1 - EPOC con exacerbación aguda
+
+RESUMEN DE HOSPITALIZACIÓN:
+Paciente masculino de 65 años con antecedentes de HTA, DM2 y EPOC quien ingresó al servicio de urgencias por cuadro de 4 días de evolución consistente en fiebre (39.2°C), tos productiva con expectoración purulenta, disnea moderada y malestar general. Al ingreso se documentó SpO2 de 86% en aire ambiente, taquicardia (102 lpm) e infiltrado basal derecho en radiografía de tórax.
+
+Se inició manejo con oxígeno suplementario mediante cánula nasal a 3 L/min logrando SpO2 > 94%. Se tomaron hemocultivos (x2), urocultivo y aspirado bronquial. Se inició cubrimiento antibiótico empírico con Ampicilina/Sulbactam 3g IV cada 6 horas y Claritromicina 500mg VO cada 12 horas según esquema institucional para NAC grave en paciente con comorbilidades.
+
+Evolución favorable con defervescencia al 3° día, mejoría de la disnea y de los parámetros inflamatorios (PCR: 18.4 → 2.1 mg/dL; leucocitos: 18.200 → 9.800/µL). Hemocultivos negativos. Cultivo de aspirado bronquial: Streptococcus pneumoniae sensible a Ampicilina. Se completó esquema antibiótico parenteral por 7 días y se realizó transición a Amoxicilina/Clavulanato 875/125mg VO para completar tratamiento ambulatorio.
+
+Se optimizó manejo de comorbilidades: ajuste de antihipertensivos (Amlodipino adicionado a esquema), control glucémico con insulina NPH + correcciones con insulina cristalina (glucemias en rango al egreso), nebulizaciones con Salbutamol y Bromuro de Ipratropio con mejoría del broncoespasmo.
+
+PROCEDIMIENTOS REALIZADOS DURANTE LA HOSPITALIZACIÓN:
+- Radiografía de tórax PA y lateral (05/05/2026 y 12/05/2026)
+- Hemocultivos x2 (05/05/2026) - Negativos
+- Cultivo de aspirado bronquial (06/05/2026) - S. pneumoniae
+- Gases arteriales seriados (06/05 y 09/05/2026)
+- Espirometría (11/05/2026): Patrón obstructivo moderado
+- Ecografía abdominal (08/05/2026): Sin hallazgos relevantes
+
+CONDICIÓN AL EGRESO:
+Estable hemodinámicamente. Afebril por 72 horas. SpO2: 95% (AA). FC: 78 lpm. TA: 130/84 mmHg. Tolera dieta oral. Deambula sin dificultad.
+
+TRATAMIENTO AL EGRESO:
+1. Amoxicilina/Clavulanato 875/125mg VO cada 12 horas por 5 días más
+2. Salbutamol inhalador (MDI) 2 puff cada 6-8 horas según necesidad
+3. Tiotropio inhalador 18mcg 1 inhalación diaria (nuevo)
+4. Losartán 100mg + Amlodipino 5mg VO cada día (ajuste)
+5. Metformina 850mg VO cada 12 horas con comidas
+6. Insulina NPH 10UI SC noche (hasta control ambulatorio)
+
+RECOMENDACIONES AL EGRESO:
+- Dieta cardio-diabética baja en sodio
+- No tabaquismo (reforzado durante la hospitalización)
+- Vacunación antineumocócica y antigripal (programar en EPS)
+- Control urgente si presenta: fiebre, disnea en reposo, SpO2 < 92%
+
+CITAS PROGRAMADAS:
+- Medicina Interna: 21/05/2026 (1 semana post-egreso)
+- Neumología: 28/05/2026
+- Endocrinología: 04/06/2026
+
+MÉDICO TRATANTE:
+Nombre: Dra. Claudia Patricia Niño Espinosa
+Especialidad: Medicina Interna
+Registro Médico: 89234-Col
+Jefe de sala: Dr. Héctor Ramírez Useche - RM: 45678-Col
+
+Fecha de elaboración de epicrisis: 14/05/2026
+
+[FIRMA DEL MÉDICO TRATANTE]        [SELLO INSTITUCIONAL]
+________________________________
+Dra. Claudia P. Niño E.
+RM: 89234-Col | Medicina Interna
+Hospital Universitario San Ignacio

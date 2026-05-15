@@ -1,0 +1,66 @@
+FÓRMULA MÉDICA
+==============
+INSTITUCIÓN: Centro Médico Especializado de Colombia - CMEC
+NIT: 900.234.567-1
+Dirección: Av. El Dorado # 68-47, Bogotá D.C.
+Teléfono: (601) 234-5678
+CÓDIGO HABILITACIÓN: 110010278904
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DATOS DEL PACIENTE:
+Nombre: Juan Carlos Peña Vargas
+C.C.: 79.543.210 de Bogotá
+Fecha de nacimiento: 22/08/1978 | Edad: 47 años
+EPS: Sanitas | N° afiliado: 00456789-2
+Diagnóstico: K29.1 - Gastritis crónica / J06.9 - IRA
+Fecha de formulación: 14/05/2026
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MEDICAMENTOS PRESCRITOS:
+
+1. OMEPRAZOL 20mg (cápsulas)
+   Vía: Oral
+   Dosis: 1 cápsula en ayunas (30 min antes del desayuno)
+   Frecuencia: Cada 24 horas
+   Duración: 30 días
+   Cantidad: 30 cápsulas
+   Indicaciones: Tomar con vaso lleno de agua. No masticar.
+
+2. AZITROMICINA 500mg (tabletas)
+   Vía: Oral
+   Dosis: 1 tableta
+   Frecuencia: Cada 24 horas
+   Duración: 3 días
+   Cantidad: 3 tabletas
+   Indicaciones: Tomar preferiblemente en ayunas o con el estómago vacío.
+
+3. IBUPROFENO 400mg (tabletas)
+   Vía: Oral
+   Dosis: 1 tableta
+   Frecuencia: Cada 8 horas con alimentos
+   Duración: 5 días (máximo)
+   Cantidad: 15 tabletas
+   Indicaciones: Tomar con alimentos para reducir irritación gástrica. No exceder 3 días sin reevaluar. Suspender si presenta dolor abdominal intenso.
+   NOTA: Vigilar por antecedente de gastritis. Asociar con omeprazol.
+
+RECOMENDACIONES GENERALES:
+- Completar el esquema de antibiótico aunque mejore los síntomas.
+- Guardar reposo relativo y mantener buena hidratación.
+- Dieta blanda, evitar condimentados y grasas.
+- Consultar urgencias si presenta: fiebre > 39°C, dificultad respiratoria, vómito persistente o empeoramiento del cuadro.
+- Control médico en 7 días o antes si no hay mejoría.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MÉDICO FORMULADOR:
+Nombre: Dra. Laura Catalina Sánchez Bernal
+Especialidad: Medicina General
+Registro Médico (RETHUS): 67823-Col
+Teléfono de contacto: 315-678-9012
+Fecha: 14/05/2026
+
+[FIRMA DEL MÉDICO]        [SELLO MÉDICO]
+___________________________
+Dra. Laura C. Sánchez B.
+RM: 67823-Col
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Válida por: 30 días a partir de la fecha de expedición

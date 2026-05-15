@@ -1,0 +1,91 @@
+HISTORIA CLÍNICA - CONSULTA EXTERNA
+=====================================
+INSTITUCIÓN PRESTADORA DE SALUD: Clínica San Rafael
+NIT: 830.001.234-5
+CÓDIGO HABILITACIÓN: 110010152301
+
+DATOS DEL PACIENTE:
+Nombre completo: María Elena Rodríguez Herrera
+Tipo y N° de documento: C.C. 52.345.678 expedida en Bogotá
+Fecha de nacimiento: 15/03/1985 | Edad: 41 años
+Sexo: Femenino | Grupo sanguíneo: O+
+EPS/Aseguradora: Nueva EPS | Tipo afiliación: Cotizante
+Dirección: Cra. 45 # 26-10, Bogotá D.C.
+Teléfono: 310-456-7890
+Responsable: Carlos Rodríguez (esposo) - 320-111-2222
+
+FECHA Y HORA DE CONSULTA: 14/05/2026 - 09:30 AM
+TIPO DE CONSULTA: Consulta externa - Primera vez
+SERVICIO: Medicina Interna
+
+MOTIVO DE CONSULTA:
+Dolor epigástrico de 3 semanas de evolución.
+
+ENFERMEDAD ACTUAL (Anamnesis):
+Paciente de 41 años quien consulta por cuadro de 3 semanas de evolución consistente en dolor epigástrico tipo ardor, de moderada intensidad (EVA 5/10), que aumenta post-prandial especialmente con ingesta de alimentos condimentados, fritos y café. Refiere mejoría parcial con antiácidos de venta libre. Asocia náuseas ocasionales (2-3 veces por semana), pirosis y regurgitación ácida frecuente. Niega vómito, hematemesis, melena, pérdida de peso, disfagia ni odinofagia.
+
+ANTECEDENTES PERSONALES:
+- Patológicos: Hipertensión arterial (2018) en manejo con Losartán 50mg/día.
+- Quirúrgicos: Apendicectomía laparoscópica (2005, Clínica Medellín).
+- Gineco-obstétricos: G2P2A0, última citología 2024 (normal).
+- Alérgicos: AINES – reacción urticariforme.
+- Tóxico-adictivos: No tabaquismo. Alcohol social ocasional.
+- Vacunación: Esquema completo según PAI.
+
+ANTECEDENTES FAMILIARES:
+Madre: Diabetes mellitus tipo 2, HTA.
+Padre: HTA, fallecido (IAM 2019).
+Hermano: Sano.
+
+REVISIÓN POR SISTEMAS:
+- Respiratorio: Sin tos, disnea ni expectoración.
+- Cardiovascular: Sin palpitaciones, disnea de esfuerzo ni edemas.
+- Gastrointestinal: Dolor epigástrico descrito. Deposiciones normales, 1 vez/día.
+- Genitourinario: Sin disuria, poliuria ni hematuria.
+- Musculoesquelético: Sin artralgias ni mialgias.
+- Neurológico: Sin cefalea, mareo ni alteraciones cognitivas.
+
+EXAMEN FÍSICO:
+Signos vitales:
+  TA: 128/82 mmHg | FC: 76 lpm | FR: 16 rpm
+  Temperatura: 36.8°C | SpO2: 97% (AA)
+  Peso: 65 kg | Talla: 163 cm | IMC: 24.5 kg/m²
+
+Estado general: Paciente en buen estado general, consciente, orientada en tiempo, lugar y persona, cooperadora, hidratada, afebril, sin dificultad respiratoria aparente.
+Piel y faneras: Normocoloreada, sin lesiones.
+Cabeza y cuello: Normocéfala. Cuello simétrico sin adenopatías. Tiroides no palpable.
+Cardiopulmonar: Ruidos cardíacos rítmicos sin soplos. Murmullo vesicular conservado bilateral.
+Abdomen: Blando, depresible, sin masas palpables. Dolor a la palpación superficial y profunda en epigastrio. Signo de Murphy negativo. Sin signos de irritación peritoneal. Ruidos intestinales presentes y de características normales. Sin hepatoesplenomegalia.
+Extremidades: Sin edemas. Pulsos distales presentes y simétricos.
+
+IMPRESIÓN DIAGNÓSTICA (CIE-10):
+1. K29.1 - Gastritis crónica superficial
+2. K21.0 - Enfermedad por reflujo gastroesofágico con esofagitis
+
+PLAN TERAPÉUTICO:
+Farmacológico:
+  - Omeprazol 20mg VO cada 12 horas por 4 semanas
+  - Hidróxido de aluminio/magnesio (Maalox) 10mL VO cada 8 horas por 2 semanas (entre comidas)
+No farmacológico:
+  - Dieta blanda: evitar condimentados, fritos, café, alcohol y chocolates
+  - Fraccionamiento de comidas (5-6 veces/día en porciones pequeñas)
+  - No acostarse 2 horas después de comer. Elevar cabecera de la cama.
+Paraclínicos solicitados:
+  - Cuadro hemático completo
+  - Prueba de antígeno de H. pylori en heces
+Interconsultas:
+  - Remisión a Gastroenterología para endoscopia digestiva alta electiva
+Control:
+  - Cita de control en 4 semanas o antes si presenta hematemesis, melena o empeoramiento del dolor.
+
+MÉDICO TRATANTE:
+Nombre: Dr. Andrés Felipe Morales Jiménez
+Especialidad: Medicina Interna
+Registro médico: 54789-Col
+Institución: Clínica San Rafael - Bogotá
+Fecha: 14/05/2026
+
+[FIRMA Y SELLO DEL MÉDICO]
+___________________________
+Dr. Andrés F. Morales J.
+RM: 54789-Col

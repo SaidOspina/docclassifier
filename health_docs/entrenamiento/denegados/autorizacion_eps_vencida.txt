@@ -1,0 +1,39 @@
+AUTORIZACIÓN DE SERVICIOS DE SALUD - EPS
+=========================================
+ENTIDAD PROMOTORA DE SALUD: Coomeva EPS
+NIT: 891.480.014-0
+
+AUTORIZACIÓN N°: AUT-COOMEVA-2026-0145-34521
+Fecha de generación: 14/03/2026
+Fecha de vencimiento: 13/04/2026  ← VENCIDA (hace más de 30 días)
+Estado: VENCIDA ✗
+
+DATOS DEL AFILIADO:
+Nombre: Camila Alejandra Torres Ruiz
+C.C.: 1.098.765.432 de Bucaramanga
+N° afiliación: COOMEVA-00-1098765432-1
+Tipo: Cotizante | Régimen: Contributivo
+
+SERVICIO AUTORIZADO:
+Tipo de servicio: CONSULTA CON ESPECIALISTA
+Especialidad: Dermatología
+Código CUPS: 890101
+Diagnóstico (CIE-10): L20.9 - Dermatitis atópica no especificada
+
+IPS prestadora: Dermacol Especialistas
+Código habilitación: 680010089201
+
+PROBLEMA IDENTIFICADO:
+Esta autorización tiene fecha de vencimiento 13/04/2026 y el paciente presenta el documento el 14/05/2026, es decir, 31 días después de su vencimiento. Las autorizaciones de servicios tienen vigencia de 30 días según la normativa de la Superintendencia Nacional de Salud (Resolución 3047/2008).
+
+Una autorización vencida NO puede ser utilizada para la prestación del servicio. El paciente debe solicitar una nueva autorización a su EPS.
+
+Adicionalmente, se detecta que:
+- El médico remitente no registró su número de registro médico en la solicitud original
+- La IPS de origen no especificó el código de habilitación
+- El documento no tiene sello digital de validación
+
+ESTADO: RECHAZADA POR VENCIMIENTO Y DATOS INCOMPLETOS
+El prestador de salud debe informar al paciente que requiere tramitar una nueva autorización actualizada.
+
+[SELLO: DOCUMENTO INVÁLIDO - VENCIDO]

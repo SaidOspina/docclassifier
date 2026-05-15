@@ -1,0 +1,79 @@
+HISTORIA CLÍNICA - URGENCIAS
+=============================
+INSTITUCIÓN: Clínica General del Norte - Barranquilla
+NIT: 890.102.023-8
+CÓDIGO HABILITACIÓN: 080010144301
+
+DATOS DEL PACIENTE:
+Nombre: Gloria Inés Palomino Suárez
+C.C.: 32.987.654 de Barranquilla
+Fecha de nacimiento: 19/09/1975 | Edad: 50 años
+Sexo: Femenino
+EPS: Mutual Ser | N° afiliación: MS-00-32987654-2
+Dirección: Cra. 38 # 74-23, Barranquilla
+Teléfono: 301-234-5678
+
+FECHA DE INGRESO: 14/05/2026 - 02:30 AM
+TIPO DE CONSULTA: Urgencias
+TRIAGE: II (Urgente)
+
+MOTIVO DE CONSULTA:
+Dolor precordial opresivo irradiado a brazo izquierdo de 2 horas de evolución.
+
+ENFERMEDAD ACTUAL:
+Paciente femenina de 50 años con antecedentes de HTA y tabaquismo quien consulta por cuadro de 2 horas de evolución de dolor precordial opresivo, 8/10 de intensidad, irradiado a brazo izquierdo y mandíbula, asociado a diaforesis profusa, náuseas y sensación de muerte inminente. Niega síncope. Inicio en reposo.
+
+ANTECEDENTES:
+- Patológicos: HTA (5 años), en manejo con Enalapril 20mg/día.
+- Tabaquismo: 20 paquetes/año (activo).
+- Familiares: Padre fallecido por IAM a los 55 años.
+- Alérgicos: Sin alergias conocidas a medicamentos.
+
+EXAMEN FÍSICO AL INGRESO:
+TA: 158/96 mmHg | FC: 98 lpm | FR: 22 rpm | SpO2: 93% (AA) | Temp: 37.1°C
+Diaforética, ansiosa, pálida.
+Corazón: Ruidos cardíacos taquicárdicos, sin soplos.
+Pulmones: Crepitantes bibasales.
+Extremidades: Sin edemas. Pulsos periféricos presentes.
+
+EKG (tomado a los 10 minutos del ingreso):
+Supradesnivel del segmento ST en V1-V4 de 3-4mm. Imagen especular en cara inferior. BLRI agudo.
+
+PARACLÍNICOS URGENTES:
+- Troponina I ultrasensible: 2.34 ng/mL [H] (VR < 0.04)
+- CK-MB: 45 U/L [H] (VR < 25)
+- BNP: 890 pg/mL [H]
+- Glicemia: 142 mg/dL [H]
+- Creatinina: 0.9 mg/dL
+- INR: 1.1
+
+DIAGNÓSTICO:
+I21.0 - Infarto agudo de miocardio transmural de pared anterior (IAMCEST)
+I10 - Hipertensión arterial
+J81.0 - Edema pulmonar agudo
+
+MANEJO INICIAL EN URGENCIAS:
+- Oxígeno por cánula nasal 4 L/min, objetivo SpO2 > 94%
+- Aspirina 300mg VO (dosis de carga)
+- Ticagrelor 180mg VO (dosis de carga)
+- Heparina no fraccionada 5000 UI IV bolo
+- Nitroglicerina 0.5mg SL (TA > 90/60)
+- Morfina 4mg IV por dolor refractario
+- Activación del protocolo de hemodinamia (cateterismo de urgencia)
+
+EVOLUCIÓN: Paciente trasladada a Unidad Coronaria para cateterismo cardíaco de urgencia.
+Hora de activación del laboratorio de hemodinamia: 02:52 AM (tiempo de primer contacto-balón: 22 min - dentro de la meta)
+
+MÉDICO TRATANTE (URGENCIAS):
+Nombre: Dr. Sergio Alejandro Castro Robles
+Especialidad: Medicina de Urgencias
+Registro Médico: 112345-Col
+Fecha y hora: 14/05/2026 - 02:45 AM
+
+[FIRMA DEL MÉDICO]         [SELLO URGENCIAS]
+_______________________________
+Dr. Sergio A. Castro R.
+RM: 112345-Col | Urgencias
+Clínica General del Norte - Barranquilla
+
+NOTA EVALUADOR: Este documento está COMPLETO con todos los datos del paciente, signos vitales, paraclínicos, diagnóstico con código CIE-10, plan terapéutico específico y firma del médico con registro. DEBE SER APROBADO.

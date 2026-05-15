@@ -1,0 +1,67 @@
+ORDEN MÉDICA - SOLICITUD DE PARACLÍNICOS
+=========================================
+INSTITUCIÓN: Clínica del Country
+NIT: 860.028.535-5
+CÓDIGO HABILITACIÓN: 110010041901
+Dirección: Cra. 16 # 82-57, Bogotá D.C.
+Teléfono: (601) 530-0470
+
+DATOS DEL PACIENTE:
+Nombre: Pedro Antonio Gómez Restrepo
+C.C.: 71.678.901 de Medellín
+Fecha de nacimiento: 17/04/1968 | Edad: 58 años
+Sexo: Masculino
+EPS: Famisanar | N° afiliado: FA-0078234-1
+Diagnóstico: E11.9 - Diabetes mellitus tipo 2 / I10 - HTA / E78.5 - Hiperlipidemia
+
+Fecha de la orden: 14/05/2026
+Tipo de consulta: Control crónico - semestral
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXÁMENES SOLICITADOS:
+
+LABORATORIO:
+☑ Glicemia en ayunas
+☑ Hemoglobina glicosilada (HbA1c)
+☑ Perfil lipídico completo (Col total, TG, HDL, LDL)
+☑ Creatinina sérica y BUN
+☑ Filtración glomerular estimada (TFG - CKD-EPI)
+☑ Microalbuminuria en muestra de orina espontánea
+☑ Cuadro hemático completo
+☑ TSH (control hipotiroidismo)
+☑ Transaminasas (AST, ALT) - seguimiento terapia con estatina
+☑ Ácido úrico sérico
+
+IMÁGENES DIAGNÓSTICAS:
+☑ Electrocardiograma de 12 derivaciones (basal)
+☑ Fondo de ojo (retinografía bilateral) - Control anual retinopatía diabética
+
+INDICACIONES PARA TOMA DE MUESTRAS:
+- Ayuno mínimo de 10 horas antes de la toma de muestras de sangre.
+- Evitar actividad física intensa el día anterior.
+- Llevar la primera orina de la mañana (muestra de 5 mL) en recipiente estéril.
+- Traer listado de medicamentos actuales al momento de la toma.
+- No suspender medicamentos habituales salvo indicación médica.
+
+URGENCIA: No urgente (Electiva)
+PRIORIDAD: Rutina
+Resultado requerido para: Consulta de control - 28/05/2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MÉDICO SOLICITANTE:
+Nombre: Dr. Felipe Augusto Torres Malagón
+Especialidad: Endocrinología
+Registro Médico (RETHUS): 45321-Col
+Servicio: Endocrinología - Consulta Externa
+Teléfono de contacto profesional: (601) 530-0470 Ext. 234
+
+Fecha: 14/05/2026
+
+[FIRMA DEL MÉDICO]          [SELLO MÉDICO]
+_______________________________
+Dr. Felipe A. Torres M.
+RM: 45321-Col | Endocrinología
+Clínica del Country - Bogotá
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Esta orden tiene validez de 30 días a partir de la fecha de expedición.
+Autorización EPS debe tramitarse previamente para exámenes especializados.

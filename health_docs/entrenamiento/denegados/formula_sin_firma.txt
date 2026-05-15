@@ -1,0 +1,32 @@
+FÓRMULA MÉDICA
+==============
+Centro Médico Los Andes
+Calle 45 # 23-10, Bogotá
+
+DATOS DEL PACIENTE:
+Nombre: Jorge Luis Martínez
+CC: 80.234.567
+EPS: Sanitas
+Fecha: 14/05/2026
+
+MEDICAMENTOS:
+
+1. AMOXICILINA 500mg
+   1 cápsula cada 8 horas por 7 días
+
+2. ACETAMINOFÉN 500mg
+   2 tabletas cada 6 horas en caso de fiebre o dolor
+
+3. LORATADINA 10mg
+   1 tableta en la noche por 10 días
+
+Diagnóstico: Infección respiratoria alta
+
+Recomendaciones: Reposo, líquidos abundantes, control en 7 días si no mejora.
+
+___________________________
+[SIN FIRMA DEL MÉDICO]
+[SIN REGISTRO MÉDICO]
+[SIN SELLO]
+
+NOTA: Esta fórmula fue entregada al paciente sin identificación del médico prescriptor, sin número de registro médico (RETHUS) y sin firma. No cumple con los requisitos establecidos en el Decreto 2200/2005 del Ministerio de Salud de Colombia para la prescripción de medicamentos. No se puede dispensar en farmacia con este documento.
